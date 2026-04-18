@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150">
+  <rect width="150" height="150" rx="8" fill="#74ACDF"/>
+  <ellipse cx="75" cy="55" rx="28" ry="28" fill="#F0F0F0"/>
+  <ellipse cx="75" cy="130" rx="50" ry="40" fill="#F0F0F0"/>
+  <text x="75" y="148" font-family="Arial" font-size="11" fill="#74ACDF" text-anchor="middle" font-weight="bold">ARG 2026</text>
+</svg>

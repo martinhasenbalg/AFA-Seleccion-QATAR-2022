@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="180" viewBox="0 0 150 180">
+  <rect width="150" height="180" rx="8" fill="#74ACDF"/>
+  <polygon points="40,30 110,30 120,70 75,60 30,70" fill="white" opacity="0.9"/>
+  <polygon points="30,70 75,60 120,70 115,130 35,130" fill="white" opacity="0.9"/>
+  <rect x="20,70" y="70" width="20" height="50" fill="white" opacity="0.9"/>
+  <text x="75" y="108" font-family="Arial Black" font-size="36" font-weight="900" fill="#74ACDF" text-anchor="middle">25</text>
+  <text x="75" y="155" font-family="Arial" font-size="13" fill="white" text-anchor="middle" font-weight="bold">Castellanos</text>
+  <text x="75" y="172" font-family="Arial" font-size="10" fill="white" text-anchor="middle">ARG · 2026</text>
+</svg>

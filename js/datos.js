@@ -48,7 +48,7 @@ const jugadores = [
 		club: 'SS Lazio',
 		partidos: 18,
 		goles: 5,
-		foto: 'imgs/castellanos.png',
+		foto: 'imgs/castellanos.svg',
 	},
 	{
 		player: 'de Paul, Rodrigo',
@@ -98,7 +98,7 @@ const jugadores = [
 		club: 'Manchester United',
 		partidos: 22,
 		goles: 6,
-		foto: 'imgs/garnacho.png',
+		foto: 'imgs/garnacho.svg',
 	},
 	{
 		player: 'González, Nicolás',
@@ -108,7 +108,7 @@ const jugadores = [
 		club: 'Juventus de Turín',
 		partidos: 45,
 		goles: 8,
-		foto: 'imgs/ngonzalez.png',
+		foto: 'imgs/ngonzalez.svg',
 	},
 	{
 		player: 'Lo Celso, Giovani',
@@ -118,7 +118,7 @@ const jugadores = [
 		club: 'Real Betis Balompié',
 		partidos: 68,
 		goles: 8,
-		foto: 'imgs/locelso.png',
+		foto: 'imgs/locelso.svg',
 	},
 	{
 		player: 'Mac Allister, Alexis',
@@ -258,7 +258,7 @@ const jugadores = [
 		club: 'Orlando City SC',
 		partidos: 15,
 		goles: 3,
-		foto: 'imgs/ftorres.png',
+		foto: 'imgs/ftorres.svg',
 	},
 
 ];

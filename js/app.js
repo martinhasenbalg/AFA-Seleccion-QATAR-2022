@@ -95,7 +95,7 @@ function mostrarJugadores(jugadores){
         jugadorHTML.innerHTML = `
             
         <div>
-            <img src="${jugador.foto}" alt="jugador"/>
+            <img src="${jugador.foto}" alt="jugador" onerror="this.onerror=null;this.src='imgs/placeholder.svg'"/>
             <p> 
             <strong>- Nombre:</strong> ${jugador.player} <br>
             <strong>- Camiseta nro:</strong> ${jugador.camiseta} <br>
